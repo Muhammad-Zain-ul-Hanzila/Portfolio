@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zain Hanzila | Portfolio</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Segoe UI', Arial, sans-serif;
+    }
+
+    body{
+      background:#0b1120;
+      color:#e5e7eb;
+      line-height:1.7;
+    }
+
+    /* ===== Top Bar ===== */
+    .top-bar{
+      background:#020617;
+      padding:14px 10%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+      z-index:100;
+      box-shadow:0 6px 20px rgba(0,0,0,0.4);
+    }
+
+    .logo{
+      font-size:1.5rem;
+      font-weight:700;
+      color:#38bdf8;
+      letter-spacing:1px;
+    }
+
+    nav a{
+      color:#e5e7eb;
+      text-decoration:none;
+      margin-left:25px;
+      font-weight:500;
+      position:relative;
+    }
+
+    nav a::after{
+      content:'';
+      position:absolute;
+      left:0;
+      bottom:-6px;
+      width:0;
+      height:2px;
+      background:#38bdf8;
+      transition:0.3s;
+    }
+
+    nav a:hover::after{
+      width:100%;
+    }
+
+    /* ===== Header ===== */
+    header{
+      padding:70px 10%;
+      text-align:center;
+      background:linear-gradient(180deg,#020617,#0b1120);
+    }
+
+    header img{
+  width:200px;
+  height:200px;
+  border-radius:50%;
+  border:4px solid #38bdf8;
+  margin-bottom:20px;
+}
+
+
+    header h1{
+      font-size:2.4rem;
+      color:#e5f3ff;
+    }
+
+    header p{
+      margin-top:10px;
+      color:#94a3b8;
+      font-size:1.1rem;
+    }
+
+    /* ===== Sections ===== */
+    section{
+      padding:70px 10%;
+    }
+
+    h2{
+      font-size:2rem;
+      margin-bottom:20px;
+      color:#38bdf8;
+      border-left:4px solid #38bdf8;
+      padding-left:12px;
+    }
+
+    .card-box{
+      background:#020617;
+      padding:35px;
+      border-radius:16px;
+      margin-bottom:40px;
+      box-shadow:0 20px 40px rgba(0,0,0,0.45);
+    }
+
+    /* ===== Skills ===== */
+    .skills ul{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+      gap:15px;
+      list-style:none;
+    }
+
+    .skills li{
+      background:#0b1120;
+      padding:14px;
+      border-radius:10px;
+      text-align:center;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .skills li:hover{
+      transform:translateY(-5px);
+      box-shadow:0 10px 20px rgba(56,189,248,0.3);
+    }
+
+    /* ===== Projects ===== */
+    .project{
+      background:#0b1120;
+      padding:25px;
+      border-radius:14px;
+      margin-bottom:20px;
+      transition:0.3s;
+    }
+
+    .project:hover{
+      transform:translateY(-4px);
+      box-shadow:0 15px 30px rgba(56,189,248,0.25);
+    }
+
+    /* ===== Contact ===== */
+    .contact form{
+      display:flex;
+      flex-direction:column;
+      gap:14px;
+    }
+
+    .contact input,
+    .contact textarea{
+      padding:12px;
+      border-radius:10px;
+      border:none;
+      background:#0b1120;
+      color:#e5e7eb;
+    }
+
+    .contact button{
+      padding:14px;
+      background:#38bdf8;
+      border:none;
+      border-radius:10px;
+      font-weight:700;
+      cursor:pointer;
+      color:#020617;
+      transition:0.3s;
+    }
+
+    .contact button:hover{
+      background:#0ea5e9;
+    }
+
+    /* ===== Footer ===== */
+    footer{
+      text-align:center;
+      padding:25px;
+      background:#020617;
+      color:#94a3b8;
+    }
+
+    .contact-links{
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.contact-btn{
+    text-decoration: none;
+    background: #222;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.contact-btn:hover{
+    background: #38bdf8;
+    transform: translateY(-3px);
+}
+  </style>
+</head>
+
+<body>
+
+<!-- ===== Top Navigation ===== -->
+<div class="top-bar">
+  <div class="logo">PORTFOLIO</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div>
+
+<!-- ===== Header ===== -->
+<header>
+  <img src="Zain.PNG" alt="Profile Picture">
+  <h1>Muhammad Zain ul Hanzila</h1>
+  <p>Web Developer | Software Engineer | Programmer</p>
+
+  <div class="contact-links">
+
+  <a href="zainulhanzilamuhammad@gmail.com" class="contact-btn">
+    📧 Email Me
+  </a>
+
+  <a href="https://github.com/Muhammad-Zain-ul-Hanzila"
+     target="_blank"
+     class="contact-btn">
+    💻 GitHub
+  </a>
+
+</div>
+
+
+</header>
+
+<section id="about">
+  <div class="card-box">
+    <h2>About Me</h2>
+    <p><strong>Undergraduate BSCS Student</strong></p><br>
+    <p>
+      I am a BSCS (Bachelor of Computer Science) student with a strong interest
+      in learning new technologies and improving my skills. I am a dedicated
+      learner who enjoys solving problems and building practical applications.
+      My goal is to become a professional software developer.
+    </p>
+  </div>
+</section>
+
+
+
+<section id="skills" class="skills">
+  <div class="card-box">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>node.js</li>
+      <li>React</li>
+      <li>PHP</li>
+      <li>Laravel</li>
+      <li>Express</li>
+      <li>C++</li>
+      <li>Java</li>
+      <li>Mysql</li>
+      <li>PostgreSql</li>
+      <li>MongoDb</li>
+    </ul>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="card-box">
+    <h2>Projects</h2>
+
+     <div class="project">
+      <h3>Library-Management-System</h3>
+      <p>
+The Library Management System is a simple console-based project developed in C++ using linked lists The main purpose of this project is to manage student records This project helps to understand the practical implementation of data structures and pointers in C++. It provides experience problem-solving and logical thinking skills.
+      </p>
+    </div>
+
+ <div class="project">
+      <h3>Perfume-Store-spa</h3>
+      <p>
+       This project is a Single Page Application (SPA) developed using React.js. The goal of this application is to create a modern and interactive online perfume store where users can browse products and add items to their shopping cart without page reloads.
+      </p>
+    </div>
+
+
+    <div class="project">
+      <h3>Flying Bird Game (Python)</h3>
+      <p>
+        A Python-based game focused on smooth movement, obstacle handling,
+        and score tracking. This project strengthened my understanding of
+        game logic and event handling.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>Flying Warrior Game (Python)</h3>
+      <p>
+        A shooting game where the player controls a plane to destroy enemies.
+        This project enhanced my skills in collision detection and game mechanics.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="card-box">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <textarea rows="4" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Muhammad Zain ul Hanzila | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
+
+
